@@ -299,4 +299,5 @@ If you are looking for a developer/team to help you build an admin panel on Lara
 [link-author2]: http://updivision.com
 [link-contributors]: ../../contributors
 #   P e r m i s s i o n M a n a g e r - m a i n  
+ #   P e r m i s s i o n M a n a g e r - m a i n  
  
